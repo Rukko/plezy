@@ -2645,6 +2645,8 @@ class _Translations$hotkeys$actions$pt_PT extends Translations$hotkeys$actions$p
 	@override String get zoomReset => 'Repor zoom';
 	@override String get subSeekNext => 'Ir para a próxima legenda';
 	@override String get subSeekPrev => 'Ir para a legenda anterior';
+	@override String get subtitleDelayIncrease => 'Atrasar legendas';
+	@override String get subtitleDelayDecrease => 'Adiantar legendas';
 	@override String get shaderToggle => 'Alternar shaders';
 	@override String get skipMarker => 'Saltar introdução/créditos';
 	@override String get screenshot => 'Capturar ecrã';
@@ -4002,6 +4004,8 @@ extension on TranslationsPtPt {
 			'hotkeys.actions.zoomReset' => 'Repor zoom',
 			'hotkeys.actions.subSeekNext' => 'Ir para a próxima legenda',
 			'hotkeys.actions.subSeekPrev' => 'Ir para a legenda anterior',
+			'hotkeys.actions.subtitleDelayIncrease' => 'Atrasar legendas',
+			'hotkeys.actions.subtitleDelayDecrease' => 'Adiantar legendas',
 			'hotkeys.actions.shaderToggle' => 'Alternar shaders',
 			'hotkeys.actions.skipMarker' => 'Saltar introdução/créditos',
 			'hotkeys.actions.screenshot' => 'Capturar ecrã',
@@ -4459,10 +4463,10 @@ extension on TranslationsPtPt {
 			'profiles.newProfile' => 'Novo perfil',
 			'profiles.profileNameHint' => 'Ex.: Visitas, Crianças, Sala',
 			'profiles.pinProtectionOptional' => 'Proteção por PIN (opcional)',
-			'profiles.pinExplain' => 'PIN de 4 dígitos necessário para mudar de perfil.',
-			'profiles.continueButton' => 'Continuar',
 			_ => null,
 		} ?? switch (path) {
+			'profiles.pinExplain' => 'PIN de 4 dígitos necessário para mudar de perfil.',
+			'profiles.continueButton' => 'Continuar',
 			'profiles.pinsDontMatch' => 'Os PINs não correspondem',
 			'profiles.tokenIdentityMismatch' => 'O token do perfil do Plex foi associado a um servidor inesperado',
 			'connections.sectionTitle' => 'Ligações',
@@ -4973,10 +4977,10 @@ extension on TranslationsPtPt {
 			'liveTv.recordingRuleUpdated' => 'Regra de gravação atualizada',
 			'liveTv.guideReloadRequested' => 'Atualização do guia pedida',
 			'liveTv.guideReloadFailed' => 'Não foi possível atualizar o guia',
-			'liveTv.rulesProcessRequested' => 'Reavaliação de regras pedida',
-			'liveTv.rulesProcessFailed' => 'Não foi possível reavaliar as regras de gravação',
 			_ => null,
 		} ?? switch (path) {
+			'liveTv.rulesProcessRequested' => 'Reavaliação de regras pedida',
+			'liveTv.rulesProcessFailed' => 'Não foi possível reavaliar as regras de gravação',
 			'liveTv.recordShow' => 'Gravar programa',
 			'liveTv.recordSettings.startEarly' => 'Começar antes (segundos)',
 			'liveTv.recordSettings.endLate' => 'Terminar depois (segundos)',
@@ -5487,10 +5491,10 @@ extension on TranslationsPtPt {
 			'performanceOverlay.cacheUsed' => 'Cache usada',
 			'performanceOverlay.cacheLimit' => 'Limite da cache',
 			'performanceOverlay.speed' => 'Velocidade',
-			'performanceOverlay.player' => 'Reprodutor',
-			'performanceOverlay.playMethod' => 'Método de reprodução',
 			_ => null,
 		} ?? switch (path) {
+			'performanceOverlay.player' => 'Reprodutor',
+			'performanceOverlay.playMethod' => 'Método de reprodução',
 			'performanceOverlay.memory' => 'Memória',
 			'performanceOverlay.uiFps' => 'UI FPS',
 			'performanceOverlay.fps' => 'FPS',

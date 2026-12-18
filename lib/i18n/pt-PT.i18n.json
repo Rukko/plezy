@@ -598,6 +598,8 @@
       "zoomReset": "Repor zoom",
       "subSeekNext": "Ir para a próxima legenda",
       "subSeekPrev": "Ir para a legenda anterior",
+      "subtitleDelayIncrease": "Atrasar legendas",
+      "subtitleDelayDecrease": "Adiantar legendas",
       "shaderToggle": "Alternar shaders",
       "skipMarker": "Saltar introdução/créditos",
       "screenshot": "Capturar ecrã"
